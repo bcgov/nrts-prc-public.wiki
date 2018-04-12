@@ -5,3 +5,5 @@ The Public Review & Comment team has been determined to build the right thing, a
 Public Review & Comment pilot went live on March 22, 2018 in the Skeena Region. But, stay tuned! You will notice ample changes to the site throughout the weeks and months as we gain more insight and feedback from users and further develop the site. If you have any feedback on our site, please send an email to NRTS.PRC@gov.bc.ca
 
 _'Dream big, because you never know what we can make happen these days'_ - [Public Review & Comment pilot project](youtu.be/EjqZsi3vW2U)
+
+![](https://media.nngroup.com/media/articles/opengraph_images/Slide061.png)
